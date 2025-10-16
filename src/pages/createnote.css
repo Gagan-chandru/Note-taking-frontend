@@ -1,0 +1,104 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-family: "Poppins", sans-serif;
+}
+
+.create-note-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100dvh;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.create-note-box {
+  background-color: #161b22;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 350px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.create-note-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.45);
+}
+
+.create-note-box h2 {
+  text-align: center;
+  color: #58a6ff;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+}
+
+.create-note-box input,
+.create-note-box textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-bottom: 1rem;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background-color: #0d1117;
+  color: #e6edf3;
+  font-size: 0.95rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  resize: none;
+  box-sizing: border-box;
+}
+
+.create-note-box input:focus,
+.create-note-box textarea:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 6px rgba(88, 166, 255, 0.3);
+}
+
+.create-note-box button {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  background: linear-gradient(90deg, #238636, #2ea043);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.create-note-box button:hover {
+  background: linear-gradient(90deg, #2ea043, #3fb950);
+  transform: translateY(-2px);
+}
+
+.create-note-box button:active {
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .create-note-box {
+    padding: 1.5rem;
+    max-height: 250px; 
+  }
+
+  .create-note-box h2 {
+    font-size: 1.1rem;
+  }
+
+  .create-note-box input,
+  .create-note-box textarea {
+    font-size: 0.9rem;
+  }
+
+  .create-note-box button {
+    padding: 0.7rem;
+    font-size: 0.9rem;
+  }
+}
+

@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #0d1117;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;            
+  background: rgba(22, 27, 34, 0.9);
+  padding: 15px 40px;
+  border-bottom: 1px solid #30363d;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 2px 15px rgba(88, 166, 255, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+}
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px; 
+}
+
+.nav-links a {
+  color: #c9d1d9;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #79c0ff;
+  text-shadow: 0 0 8px #58a6ff;
+}
+
+.notes-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  flex: 1;
+}
+
+.note-card {
+  background-color: #1c1f26;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.note-card:hover {
+  transform: scale(1.03);
+}
+
+.note-card h3 {
+  color: #f0f6fc;
+  margin-bottom: 10px;
+}
+
+.note-card p {
+  color: #c9d1d9;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.note-card .date {
+  font-size: 0.9rem;
+  color: #8b949e;
+}
+
+.note-card .actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.note-card button {
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+}
+
+.note-card .edit {
+  background: linear-gradient(90deg, #f39c12, #e67e22);
+}
+
+.note-card .delete {
+  background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  background: rgba(22, 27, 34, 0.9);
+  color: #8b949e;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  border-top: 1px solid #30363d;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 -2px 15px rgba(88, 166, 255, 0.1);
+  z-index: 10;
+}
+
+.footer a {
+  color: #58a6ff;
+  text-decoration: none;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.footer a:hover {
+  color: #79c0ff;
+  text-shadow: 0 0 8px #58a6ff;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .notes-container {
+    padding: 20px;
+    grid-template-columns: 1fr;
+  }
+}
+
